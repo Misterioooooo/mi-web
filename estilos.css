@@ -1,0 +1,135 @@
+body {
+    background-color: #1e1c1c;
+    color: white;
+    font-family: Arial, sans-serif;
+     margin: 0;
+}
+   
+
+header {
+    text-align: center;
+    padding: 20px;
+  
+}
+
+
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 0;
+}
+
+nav li {
+    cursor: pointer;
+    transition: 0.3s;
+    position: relative;
+}
+
+nav li:hover {
+    color: #00bfff;
+    transform: scale(1.1);
+}
+nav li::after {
+    content: "";
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    background-color: #00bfff;
+    left: 0;
+    bottom: -5px;
+    transition: 0.3s;
+}
+nav li:hover::after {
+    width: 100%;
+}
+
+
+section {margin: 10px;}
+
+footer {
+    text-align: center;
+    background-color: #222;
+    padding: 20px;
+}
+h1 { cursor: pointer; 
+     transition: 0.3;}
+h1:hover {color: #00bfff;
+     transform: scale(1.1); }
+
+     html {
+    scroll-behavior: smooth;
+}
+
+.hero {
+    height: 50vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: linear-gradient(135deg, #111, #1e1c1c);
+      position: relative;
+    overflow: hidden;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+    color: #ccc;
+}
+
+.hero button {
+    padding: 12px 25px;
+    background-color: #00bfff;
+    border: none;
+    color: white;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: 0.3s;
+    border-radius: 5px;
+}
+
+.hero button:hover {
+    background-color: white;
+    color: #111;
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    width: 500px;
+    height: 500px;
+    background: #00bfff;
+    border-radius: 50%;
+    top: -200px;
+    right: -200px;
+    opacity: 0.25;
+     animation: float 6s ease-in-out infinite;
+}
+
+.hero::after {
+    content: "";
+    position: absolute;
+    width: 400px;
+    height: 400px;
+    background: #00bfff;
+    border-radius: 50%;
+    bottom: -150px;
+    left: -150px;
+    opacity: 0.15;
+     animation: float 6s ease-in-out infinite;
+}
+
+@keyframes float {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-20px); }
+    100% { transform: translateY(0px); }
+}
