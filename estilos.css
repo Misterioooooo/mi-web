@@ -101,7 +101,6 @@ h1:hover {color: #00bfff;
     background-color: white;
     color: #111;
 }
-
 .hero::before {
     content: "";
     position: absolute;
